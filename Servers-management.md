@@ -1,8 +1,8 @@
 ### Add server
-    ssf-server --add webpage.com:1452/var/www/my-site
+    ssf-servers --add webpage.com:1452/var/www/my-site
 
 ### Delete server
-    ssf-server --remove 3
+    ssf-servers --remove 3
 
 ### Show servers
-    ssf-server
+    ssf-servers
